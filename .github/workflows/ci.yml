@@ -27,7 +27,7 @@ jobs:
         uses: sneat-co/cicd/actions/check-go-coverage@bc0a0e07e6506cce293f0709bd7d2d9cb49f0155
         with:
           profile: ${{ runner.temp }}/go-coverage.out
-          minimum: '1587/2009'
+          minimum: '1594/2009'
       - run: go vet -p=1 ./...
       - run: go mod verify
       - run: go mod tidy -diff
